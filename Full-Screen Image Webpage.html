@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Screen Scenic View</title>
+    <!-- Load Tailwind CSS for clean utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Reset default browser spacing and prevent any overflow scrollbars */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #090d16; /* Dark fallback background */
+        }
+    </style>
+</head>
+<body class="m-0 p-0 w-screen h-screen overflow-hidden select-none">
+
+    <!-- 
+      Main Full-Viewport Image Container
+      - w-screen & h-screen: Occupies 100vw by 100vh
+      - object-cover: Scales the image to fill the container seamlessly without distortion
+      - onerror: Automatic fallback to a reliable placeholder if the primary URL fails
+    -->
+    <main class="w-full h-full m-0 p-0">
+        <img 
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2560&q=90" 
+            alt="Scenic mountain valley landscape at sunset" 
+            class="w-screen h-screen object-cover block m-0 p-0"
+            onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/0f172a/e2e8f0?text=Scenic+Landscape';"
+        />
+    </main>
+
+</body>
+</html>
